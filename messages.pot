@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 17:40-0500\n"
+"POT-Creation-Date: 2026-12-03 06:12-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25636,7 +25636,7 @@ msgstr ""
 # File: module/setup/view/settings/paymentsexclude_add.phtml, line: 28
 # File: module/setup/view/settings/paymentsexclude_edit.phtml, line: 31
 # File: module/setup/view/settings/realtimepayments_edit.phtml, line: 29
-# File: module/setup/view/settings/settings.phtml, line: 2404
+# File: module/setup/view/settings/settings.phtml, line: 2412
 # File: module/setup/view/settings/states_edit.phtml, line: 138
 msgid "Submit"
 msgstr ""
@@ -66243,105 +66243,115 @@ msgstr ""
 msgid "Commission Breakdown Key"
 msgstr ""
 #
-# File: module/setup/view/settings/settings.phtml, line: 2315
-msgid "Funnel Recovery"
+# File: module/setup/view/settings/settings.phtml, line: 2308
+# File: module/setup/view/settings/settings.phtml, line: 2309
+msgid "GW Merchant Fee Percentage (4)"
 msgstr ""
 #
-# File: module/setup/view/settings/settings.phtml, line: 2319
-# File: module/setup/view/settings/settings.phtml, line: 2320
-msgid "Do not run decision manager fraud score if amount is bellow"
+# File: module/setup/view/settings/settings.phtml, line: 2312
+# File: module/setup/view/settings/settings.phtml, line: 2313
+msgid "Merchant Processing Fee (4)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2323
-# File: module/setup/view/settings/settings.phtml, line: 2324
-msgid "Charge Service Fee Before Ticketing"
+msgid "Funnel Recovery"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2327
 # File: module/setup/view/settings/settings.phtml, line: 2328
-msgid "Charge Serve Fee After Ticketing"
+msgid "Do not run decision manager fraud score if amount is bellow"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2331
 # File: module/setup/view/settings/settings.phtml, line: 2332
-msgid "Charge Failure Notify Emails"
+msgid "Charge Service Fee Before Ticketing"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2335
 # File: module/setup/view/settings/settings.phtml, line: 2336
-msgid "Charge Max Failed Attempts"
+msgid "Charge Serve Fee After Ticketing"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2339
+# File: module/setup/view/settings/settings.phtml, line: 2340
+msgid "Charge Failure Notify Emails"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2343
 # File: module/setup/view/settings/settings.phtml, line: 2344
-msgid "Plan Billing Exempt (Agent Id (separate by comma))"
-msgstr ""
-#
-# File: module/setup/view/settings/settings.phtml, line: 2347
-# File: module/setup/view/settings/settings.phtml, line: 2348
-msgid "Payment Ids Allowed in B2C (0,1,6,11,17,21,24,25,26,27 payment_ids accepted from public sites (b2b=0), comma-separated)"
+msgid "Charge Max Failed Attempts"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2351
 # File: module/setup/view/settings/settings.phtml, line: 2352
-msgid "Payment Ids Allowed in B2B (0,1,3,4,6,10,11,17,24 payment_ids accepted from agents (b2b=1), comma-separated)"
+msgid "Plan Billing Exempt (Agent Id (separate by comma))"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2355
 # File: module/setup/view/settings/settings.phtml, line: 2356
-msgid "Velocity B2C Max (5 Most bookings per site agent within the window. 0 turns the limit off)"
+msgid "Payment Ids Allowed in B2C (0,1,6,11,17,21,24,25,26,27 payment_ids accepted from public sites (b2b=0), comma-separated)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2359
 # File: module/setup/view/settings/settings.phtml, line: 2360
-msgid "Velocity B2C Minutes (10 Length of the window in minutes. 0 also turns the limit off)"
+msgid "Payment Ids Allowed in B2B (0,1,3,4,6,10,11,17,24 payment_ids accepted from agents (b2b=1), comma-separated)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2363
 # File: module/setup/view/settings/settings.phtml, line: 2364
-msgid "Knowledge Base Version (3)"
+msgid "Velocity B2C Max (5 Most bookings per site agent within the window. 0 turns the limit off)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2367
 # File: module/setup/view/settings/settings.phtml, line: 2368
-msgid "Agent Id's that have access to all companies"
+msgid "Velocity B2C Minutes (10 Length of the window in minutes. 0 also turns the limit off)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2371
 # File: module/setup/view/settings/settings.phtml, line: 2372
-msgid "Velocity Alert Email (empty Who gets the “bookings blocked” email; several addresses can be separated by commas. Empty means it goes to reservationsemailfrom)"
+msgid "Knowledge Base Version (3)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2375
+# File: module/setup/view/settings/settings.phtml, line: 2376
+msgid "Agent Id's that have access to all companies"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2379
 # File: module/setup/view/settings/settings.phtml, line: 2380
-msgid "Accounts Receivable Alert Products (air | air add hotel, transfer, activity, car, cruise, tour to widen it )"
-msgstr ""
-#
-# File: module/setup/view/settings/settings.phtml, line: 2383
-# File: module/setup/view/settings/settings.phtml, line: 2384
-msgid "Accounts Receivable Cash Alert Days (7 - max days between purchase and departure)"
+msgid "Velocity Alert Email (empty Who gets the “bookings blocked” email; several addresses can be separated by commas. Empty means it goes to reservationsemailfrom)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2387
 # File: module/setup/view/settings/settings.phtml, line: 2388
-msgid "Accounts Receivable Alert Companies ((empty) company ids, empty = every company)"
+msgid "Accounts Receivable Alert Products (air | air add hotel, transfer, activity, car, cruise, tour to widen it )"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2391
-msgid "Accounts Receivable Sender Email From (sender (noreply@clickandbook.com) )"
-msgstr ""
-#
 # File: module/setup/view/settings/settings.phtml, line: 2392
-msgid "Accounts Receivable Sender Email From (sender (noreply@clickandbook.com) ) "
+msgid "Accounts Receivable Cash Alert Days (7 - max days between purchase and departure)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2395
 # File: module/setup/view/settings/settings.phtml, line: 2396
-msgid "Accounts Receivable Alert Since ( time of migrate bookings purchased before it are ignored (no flood on the first run) ( 1795900809 ) )"
+msgid "Accounts Receivable Alert Companies ((empty) company ids, empty = every company)"
 msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2399
+msgid "Accounts Receivable Sender Email From (sender (noreply@clickandbook.com) )"
+msgstr ""
+#
 # File: module/setup/view/settings/settings.phtml, line: 2400
+msgid "Accounts Receivable Sender Email From (sender (noreply@clickandbook.com) ) "
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2403
+# File: module/setup/view/settings/settings.phtml, line: 2404
+msgid "Accounts Receivable Alert Since ( time of migrate bookings purchased before it are ignored (no flood on the first run) ( 1795900809 ) )"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2407
+# File: module/setup/view/settings/settings.phtml, line: 2408
 msgid "Send Accounts Receivable Cash Alerts To ((empty) AR e-mails, ;-separated. Per-company override through NotificationRecipients, like the other alert e-mails)"
 msgstr ""
 #
