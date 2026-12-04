@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 05:26-0500\n"
+"POT-Creation-Date: 2026-12-04 11:30-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2039,7 +2039,6 @@ msgid "Important Notice: Account Deactivation - Action Required"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/agent_disable.phtml, line: 17
-# File: module/ages/src/Controller/Templates/message.phtml, line: 252
 # File: module/ages/src/Controller/Templates/notification_airreport.phtml, line: 20
 # File: module/ages/src/Controller/Templates/notification_confirmed_signature.phtml, line: 20
 # File: module/ages/src/Controller/Templates/notification_disableagents.phtml, line: 20
@@ -2056,7 +2055,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/notification_pending_signature.phtml, line: 20
 # File: module/ages/src/Controller/Templates/notification_sfee.phtml, line: 20
 # File: module/ages/src/Controller/Templates/notification_twilio.phtml, line: 20
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 # File: module/ages/src/Controller/LoginController.php, line: 893
 # File: module/ages/src/Controller/LoginController.php, line: 894
 msgid "Dear"
@@ -2216,6 +2215,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 751
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 766
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 791
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 94
 # File: module/ages/src/Controller/CMS.php, line: 1629
 # File: module/ages/src/Controller/CMS.php, line: 17327
 # File: module/ages/src/Controller/GiftCards.php, line: 1784
@@ -2747,6 +2747,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 2945
 # File: module/ages/src/Controller/Templates/settlement.phtml, line: 166
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 1070
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 106
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 141
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 16945
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 18474
@@ -5031,23 +5032,6 @@ msgstr ""
 msgid "Total :"
 msgstr ""
 #
-# File: module/ages/src/Controller/Templates/message.phtml, line: 259
-msgid "View Terms & Conditions"
-msgstr ""
-#
-# File: module/ages/src/Controller/Templates/message.phtml, line: 259
-# File: module/ages/src/Controller/Templates/voucher.phtml, line: 329
-# File: module/ages/view/ages/dynamic-packaging/supplierpayments.phtml, line: 139
-# File: module/ages/view/ages/dynamic-packaging/supplierpaymentspay.phtml, line: 143
-# File: module/ages/view/ages/dynamic-packaging/supplierpaymentsunknown.phtml, line: 141
-# File: module/ages/view/ages/dynamic-packaging/timelimit.phtml, line: 221
-msgid "Pay"
-msgstr ""
-#
-# File: module/ages/src/Controller/Templates/message.phtml, line: 262
-msgid "Best Regards"
-msgstr ""
-#
 # File: module/ages/src/Controller/Templates/notification_airreport.phtml, line: 22
 # File: module/ages/src/Controller/Templates/notification_confirmed_signature.phtml, line: 22
 # File: module/ages/src/Controller/Templates/notification_disableagents.phtml, line: 22
@@ -5448,6 +5432,7 @@ msgid "Breakdown of emails sent by agent"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/notification_newsletters.phtml, line: 43
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 120
 # File: module/ages/src/Controller/Newsletter.php, line: 7280
 # File: module/ages/src/Controller/Reports.php, line: 4674
 # File: module/ages/view/ages/activities/analysis.phtml, line: 18
@@ -5801,7 +5786,7 @@ msgid "New Agent has been Created"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/openagent_notification.phtml, line: 16
-# File: module/ages/src/Controller/Agents.php, line: 5295
+# File: module/ages/src/Controller/Agents.php, line: 5297
 msgid "Agent Id:"
 msgstr ""
 #
@@ -6066,6 +6051,7 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/reservation.phtml, line: 180
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 834
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 99
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 834
 msgid "Room"
 msgstr ""
@@ -7528,6 +7514,7 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 559
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 712
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 114
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 559
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 712
 # File: module/ages/view/ages/customers/travelling.phtml, line: 32
@@ -8221,6 +8208,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 706
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 868
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 952
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 103
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 1691
 # File: module/ages/view/ages/cruises/viewdetails.phtml, line: 17
 # File: module/ages/view/ages/customers/cancellationrequests.phtml, line: 36
@@ -9077,9 +9065,9 @@ msgid "Reservation Status"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 90
-# File: module/ages/src/Controller/Agents.php, line: 4349
-# File: module/ages/src/Controller/Agents.php, line: 10928
-# File: module/ages/src/Controller/Agents.php, line: 13495
+# File: module/ages/src/Controller/Agents.php, line: 4350
+# File: module/ages/src/Controller/Agents.php, line: 10933
+# File: module/ages/src/Controller/Agents.php, line: 13502
 # File: module/ages/src/Controller/Air.php, line: 3636
 # File: module/ages/src/Controller/Cruises.php, line: 3566
 # File: module/ages/src/Controller/Cruises.php, line: 3741
@@ -9103,8 +9091,8 @@ msgstr ""
 # File: module/ages/src/Controller/Reports.php, line: 3089
 # File: module/ages/src/Controller/Reports.php, line: 4220
 # File: module/ages/src/Controller/Reports.php, line: 9409
-# File: module/ages/src/Controller/SubAgents.php, line: 4094
-# File: module/ages/src/Controller/SubAgents.php, line: 6661
+# File: module/ages/src/Controller/SubAgents.php, line: 4097
+# File: module/ages/src/Controller/SubAgents.php, line: 6666
 # File: module/ages/view/ages/agents/add_reservations.phtml, line: 70
 # File: module/ages/view/ages/agents/edit_reservations.phtml, line: 69
 # File: module/ages/view/ages/air/listreservations.phtml, line: 72
@@ -9324,6 +9312,14 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 325
 msgid "Deposit Policy"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/voucher.phtml, line: 329
+# File: module/ages/view/ages/dynamic-packaging/supplierpayments.phtml, line: 139
+# File: module/ages/view/ages/dynamic-packaging/supplierpaymentspay.phtml, line: 143
+# File: module/ages/view/ages/dynamic-packaging/supplierpaymentsunknown.phtml, line: 141
+# File: module/ages/view/ages/dynamic-packaging/timelimit.phtml, line: 221
+msgid "Pay"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 329
@@ -9574,6 +9570,106 @@ msgstr ""
 msgid "This offer is valid across all products - hotels, flights, transfers, tours, and more."
 msgstr ""
 #
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 33
+msgid "In penalty"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 34
+msgid "This reservation is now under cancellation penalty"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 36
+msgid "Last day"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 37
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 40
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 43
+#, php-format
+msgid "Cancellation charges start on %s"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 39
+msgid "1 day left"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 42
+#, php-format
+msgid "%s days left"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
+#, php-format
+msgid "Dear %s,"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
+msgid "Dear agent,"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 55
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 65
+msgid "Payment pending"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 63
+msgid "TEST - sent from the console, the agent did not receive this message."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 65
+# File: module/ages/src/Controller/Users.php, line: 7078
+# File: module/ages/view/ages/agents/report.phtml, line: 727
+# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 22
+msgid "Reservation"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 69
+msgid "Internal copy of the notice sent to the agent: the reservation below is confirmed with the supplier and has not been paid."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 73
+#, php-format
+msgid "Your reservation #%s is confirmed but has not been paid, and its free cancellation period ended on %s. Cancelling it now incurs charges."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 74
+msgid "Please settle the payment as soon as possible."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 76
+#, php-format
+msgid "Your reservation #%s is confirmed but has not been paid. From %s it will incur cancellation charges."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 77
+msgid "Please settle the payment or cancel the reservation before that date to avoid penalties."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 83
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 105
+msgid "Charges apply from"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 87
+msgid "Amount pending"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 101
+msgid "Check-in"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 101
+msgid "Check-out"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 132
+msgid "View reservation and pay"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 134
+msgid "This is an automated reminder. If the payment has already been made, please disregard this message."
+msgstr ""
+#
 # File: module/ages/src/Controller/Activities.php, line: 244
 # File: module/ages/src/Controller/Affiliates.php, line: 5340
 # File: module/ages/src/Controller/Air.php, line: 1163
@@ -9677,7 +9773,7 @@ msgstr ""
 # File: module/ages/src/Controller/Agents.php, line: 1244
 # File: module/ages/src/Controller/Agents.php, line: 1564
 # File: module/ages/src/Controller/Agents.php, line: 1689
-# File: module/ages/src/Controller/Agents.php, line: 9330
+# File: module/ages/src/Controller/Agents.php, line: 9334
 # File: module/ages/src/Controller/Air.php, line: 1203
 # File: module/ages/src/Controller/Air.php, line: 2060
 # File: module/ages/src/Controller/Air.php, line: 2082
@@ -9932,8 +10028,8 @@ msgid "All"
 msgstr ""
 #
 # File: module/ages/src/Controller/Activities.php, line: 288
-# File: module/ages/src/Controller/Agents.php, line: 10934
-# File: module/ages/src/Controller/Agents.php, line: 13501
+# File: module/ages/src/Controller/Agents.php, line: 10939
+# File: module/ages/src/Controller/Agents.php, line: 13508
 # File: module/ages/src/Controller/Air.php, line: 1207
 # File: module/ages/src/Controller/Air.php, line: 2141
 # File: module/ages/src/Controller/Air.php, line: 2327
@@ -9949,8 +10045,8 @@ msgstr ""
 # File: module/ages/src/Controller/Insurances.php, line: 287
 # File: module/ages/src/Controller/Packages.php, line: 291
 # File: module/ages/src/Controller/Reports.php, line: 2654
-# File: module/ages/src/Controller/SubAgents.php, line: 4114
-# File: module/ages/src/Controller/SubAgents.php, line: 6681
+# File: module/ages/src/Controller/SubAgents.php, line: 4117
+# File: module/ages/src/Controller/SubAgents.php, line: 6686
 # File: module/ages/src/Controller/Tours.php, line: 287
 # File: module/ages/src/Controller/Transfers.php, line: 288
 # File: module/ages/view/ages/agents/index.phtml, line: 60
@@ -9967,8 +10063,8 @@ msgid "B2B"
 msgstr ""
 #
 # File: module/ages/src/Controller/Activities.php, line: 292
-# File: module/ages/src/Controller/Agents.php, line: 10936
-# File: module/ages/src/Controller/Agents.php, line: 13503
+# File: module/ages/src/Controller/Agents.php, line: 10941
+# File: module/ages/src/Controller/Agents.php, line: 13510
 # File: module/ages/src/Controller/Air.php, line: 1211
 # File: module/ages/src/Controller/Air.php, line: 2145
 # File: module/ages/src/Controller/Air.php, line: 2331
@@ -9986,8 +10082,8 @@ msgstr ""
 # File: module/ages/src/Controller/Reports.php, line: 351
 # File: module/ages/src/Controller/Reports.php, line: 2658
 # File: module/ages/src/Controller/Reports.php, line: 6180
-# File: module/ages/src/Controller/SubAgents.php, line: 4116
-# File: module/ages/src/Controller/SubAgents.php, line: 6683
+# File: module/ages/src/Controller/SubAgents.php, line: 4119
+# File: module/ages/src/Controller/SubAgents.php, line: 6688
 # File: module/ages/src/Controller/Tours.php, line: 291
 # File: module/ages/src/Controller/Transfers.php, line: 292
 # File: module/ages/view/ages/air/private.phtml, line: 28
@@ -10022,18 +10118,18 @@ msgstr ""
 # File: module/ages/src/Controller/Affiliates.php, line: 5469
 # File: module/ages/src/Controller/Affiliates.php, line: 5482
 # File: module/ages/src/Controller/Affiliates.php, line: 5483
-# File: module/ages/src/Controller/Agents.php, line: 4146
-# File: module/ages/src/Controller/Agents.php, line: 4175
-# File: module/ages/src/Controller/Agents.php, line: 4259
-# File: module/ages/src/Controller/Agents.php, line: 9825
-# File: module/ages/src/Controller/Agents.php, line: 10677
-# File: module/ages/src/Controller/Agents.php, line: 10706
-# File: module/ages/src/Controller/Agents.php, line: 10790
-# File: module/ages/src/Controller/Agents.php, line: 10877
-# File: module/ages/src/Controller/Agents.php, line: 13247
-# File: module/ages/src/Controller/Agents.php, line: 13276
-# File: module/ages/src/Controller/Agents.php, line: 13360
-# File: module/ages/src/Controller/Agents.php, line: 13444
+# File: module/ages/src/Controller/Agents.php, line: 4147
+# File: module/ages/src/Controller/Agents.php, line: 4176
+# File: module/ages/src/Controller/Agents.php, line: 4260
+# File: module/ages/src/Controller/Agents.php, line: 9830
+# File: module/ages/src/Controller/Agents.php, line: 10682
+# File: module/ages/src/Controller/Agents.php, line: 10711
+# File: module/ages/src/Controller/Agents.php, line: 10795
+# File: module/ages/src/Controller/Agents.php, line: 10882
+# File: module/ages/src/Controller/Agents.php, line: 13254
+# File: module/ages/src/Controller/Agents.php, line: 13283
+# File: module/ages/src/Controller/Agents.php, line: 13367
+# File: module/ages/src/Controller/Agents.php, line: 13451
 # File: module/ages/src/Controller/Air.php, line: 1362
 # File: module/ages/src/Controller/Air.php, line: 1376
 # File: module/ages/src/Controller/Air.php, line: 1846
@@ -10157,13 +10253,13 @@ msgstr ""
 # File: module/ages/src/Controller/Reports.php, line: 9746
 # File: module/ages/src/Controller/Reports.php, line: 9747
 # File: module/ages/src/Controller/Reports.php, line: 11312
-# File: module/ages/src/Controller/SubAgents.php, line: 3883
-# File: module/ages/src/Controller/SubAgents.php, line: 3910
-# File: module/ages/src/Controller/SubAgents.php, line: 4037
-# File: module/ages/src/Controller/SubAgents.php, line: 6455
-# File: module/ages/src/Controller/SubAgents.php, line: 6480
-# File: module/ages/src/Controller/SubAgents.php, line: 6604
-# File: module/ages/src/Controller/SubAgents.php, line: 6745
+# File: module/ages/src/Controller/SubAgents.php, line: 3886
+# File: module/ages/src/Controller/SubAgents.php, line: 3913
+# File: module/ages/src/Controller/SubAgents.php, line: 4040
+# File: module/ages/src/Controller/SubAgents.php, line: 6460
+# File: module/ages/src/Controller/SubAgents.php, line: 6485
+# File: module/ages/src/Controller/SubAgents.php, line: 6609
+# File: module/ages/src/Controller/SubAgents.php, line: 6750
 # File: module/ages/src/Controller/Tours.php, line: 3952
 # File: module/ages/src/Controller/Tours.php, line: 4055
 # File: module/ages/src/Controller/Transfers.php, line: 457
@@ -10250,8 +10346,8 @@ msgstr ""
 # File: module/ages/src/Controller/Agents.php, line: 1616
 # File: module/ages/src/Controller/Agents.php, line: 2054
 # File: module/ages/src/Controller/Agents.php, line: 2055
-# File: module/ages/src/Controller/Agents.php, line: 4596
-# File: module/ages/src/Controller/Agents.php, line: 9835
+# File: module/ages/src/Controller/Agents.php, line: 4597
+# File: module/ages/src/Controller/Agents.php, line: 9840
 # File: module/ages/src/Controller/Air.php, line: 3060
 # File: module/ages/src/Controller/Air.php, line: 3245
 # File: module/ages/src/Controller/Air.php, line: 3546
@@ -10849,46 +10945,46 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 2707
 # File: module/ages/src/Controller/Affiliates.php, line: 3944
-# File: module/ages/src/Controller/Agents.php, line: 4345
-# File: module/ages/src/Controller/Agents.php, line: 10924
-# File: module/ages/src/Controller/Agents.php, line: 13491
+# File: module/ages/src/Controller/Agents.php, line: 4346
+# File: module/ages/src/Controller/Agents.php, line: 10929
+# File: module/ages/src/Controller/Agents.php, line: 13498
 # File: module/ages/src/Controller/CMS.php, line: 11633
 # File: module/ages/src/Controller/CMS.php, line: 17831
 # File: module/ages/src/Controller/Newsletter.php, line: 1940
 # File: module/ages/src/Controller/Newsletter.php, line: 5876
 # File: module/ages/src/Controller/Reports.php, line: 3081
 # File: module/ages/src/Controller/Reports.php, line: 4212
-# File: module/ages/src/Controller/SubAgents.php, line: 4090
-# File: module/ages/src/Controller/SubAgents.php, line: 6657
+# File: module/ages/src/Controller/SubAgents.php, line: 4093
+# File: module/ages/src/Controller/SubAgents.php, line: 6662
 msgid "Enable"
 msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 2709
 # File: module/ages/src/Controller/Affiliates.php, line: 3946
-# File: module/ages/src/Controller/Agents.php, line: 4347
-# File: module/ages/src/Controller/Agents.php, line: 10926
-# File: module/ages/src/Controller/Agents.php, line: 13493
+# File: module/ages/src/Controller/Agents.php, line: 4348
+# File: module/ages/src/Controller/Agents.php, line: 10931
+# File: module/ages/src/Controller/Agents.php, line: 13500
 # File: module/ages/src/Controller/CMS.php, line: 11629
 # File: module/ages/src/Controller/CMS.php, line: 17827
 # File: module/ages/src/Controller/Newsletter.php, line: 1936
 # File: module/ages/src/Controller/Newsletter.php, line: 5872
 # File: module/ages/src/Controller/Reports.php, line: 3085
 # File: module/ages/src/Controller/Reports.php, line: 4216
-# File: module/ages/src/Controller/SubAgents.php, line: 4092
-# File: module/ages/src/Controller/SubAgents.php, line: 6659
+# File: module/ages/src/Controller/SubAgents.php, line: 4095
+# File: module/ages/src/Controller/SubAgents.php, line: 6664
 msgid "Disable"
 msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 3071
 # File: module/ages/src/Controller/Affiliates.php, line: 4907
 # File: module/ages/src/Controller/Agents.php, line: 2070
-# File: module/ages/src/Controller/Agents.php, line: 4068
-# File: module/ages/src/Controller/Agents.php, line: 5321
-# File: module/ages/src/Controller/Agents.php, line: 10599
-# File: module/ages/src/Controller/Agents.php, line: 13168
-# File: module/ages/src/Controller/Agents.php, line: 13736
-# File: module/ages/src/Controller/Agents.php, line: 13903
-# File: module/ages/src/Controller/Agents.php, line: 14097
+# File: module/ages/src/Controller/Agents.php, line: 4069
+# File: module/ages/src/Controller/Agents.php, line: 5323
+# File: module/ages/src/Controller/Agents.php, line: 10604
+# File: module/ages/src/Controller/Agents.php, line: 13175
+# File: module/ages/src/Controller/Agents.php, line: 13743
+# File: module/ages/src/Controller/Agents.php, line: 13910
+# File: module/ages/src/Controller/Agents.php, line: 14104
 # File: module/ages/src/Controller/Air.php, line: 4314
 # File: module/ages/src/Controller/Air.php, line: 4536
 # File: module/ages/src/Controller/CMS.php, line: 4559
@@ -10941,9 +11037,9 @@ msgstr ""
 # File: module/ages/src/Controller/Reports.php, line: 12478
 # File: module/ages/src/Controller/Reports.php, line: 12492
 # File: module/ages/src/Controller/ServiceFees.php, line: 900
-# File: module/ages/src/Controller/SubAgents.php, line: 3810
-# File: module/ages/src/Controller/SubAgents.php, line: 6377
-# File: module/ages/src/Controller/SubAgents.php, line: 6960
+# File: module/ages/src/Controller/SubAgents.php, line: 3813
+# File: module/ages/src/Controller/SubAgents.php, line: 6382
+# File: module/ages/src/Controller/SubAgents.php, line: 6965
 # File: module/ages/src/Controller/Tours.php, line: 877
 # File: module/ages/src/Controller/Tours.php, line: 1283
 # File: module/ages/src/Controller/Transfers.php, line: 3374
@@ -10963,23 +11059,23 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 3096
 # File: module/ages/src/Controller/Affiliates.php, line: 4929
-# File: module/ages/src/Controller/Agents.php, line: 4098
-# File: module/ages/src/Controller/Agents.php, line: 10629
-# File: module/ages/src/Controller/Agents.php, line: 13199
+# File: module/ages/src/Controller/Agents.php, line: 4099
+# File: module/ages/src/Controller/Agents.php, line: 10634
+# File: module/ages/src/Controller/Agents.php, line: 13206
 # File: module/ages/src/Controller/Reports.php, line: 11157
 # File: module/ages/src/Controller/Reports.php, line: 11334
-# File: module/ages/src/Controller/SubAgents.php, line: 3836
-# File: module/ages/src/Controller/SubAgents.php, line: 6403
+# File: module/ages/src/Controller/SubAgents.php, line: 3839
+# File: module/ages/src/Controller/SubAgents.php, line: 6408
 msgid "All Supervisors"
 msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 3177
 # File: module/ages/src/Controller/Affiliates.php, line: 5096
-# File: module/ages/src/Controller/Agents.php, line: 4367
-# File: module/ages/src/Controller/Agents.php, line: 10955
-# File: module/ages/src/Controller/Agents.php, line: 13521
-# File: module/ages/src/Controller/SubAgents.php, line: 4120
-# File: module/ages/src/Controller/SubAgents.php, line: 6687
+# File: module/ages/src/Controller/Agents.php, line: 4368
+# File: module/ages/src/Controller/Agents.php, line: 10960
+# File: module/ages/src/Controller/Agents.php, line: 13528
+# File: module/ages/src/Controller/SubAgents.php, line: 4123
+# File: module/ages/src/Controller/SubAgents.php, line: 6692
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5928
 # File: module/ages/view/ages/dynamic-packaging/view_guests.phtml, line: 135
 msgid "Mr."
@@ -10987,11 +11083,11 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 3179
 # File: module/ages/src/Controller/Affiliates.php, line: 5098
-# File: module/ages/src/Controller/Agents.php, line: 4369
-# File: module/ages/src/Controller/Agents.php, line: 10957
-# File: module/ages/src/Controller/Agents.php, line: 13523
-# File: module/ages/src/Controller/SubAgents.php, line: 4122
-# File: module/ages/src/Controller/SubAgents.php, line: 6689
+# File: module/ages/src/Controller/Agents.php, line: 4370
+# File: module/ages/src/Controller/Agents.php, line: 10962
+# File: module/ages/src/Controller/Agents.php, line: 13530
+# File: module/ages/src/Controller/SubAgents.php, line: 4125
+# File: module/ages/src/Controller/SubAgents.php, line: 6694
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5929
 # File: module/ages/view/ages/dynamic-packaging/view_guests.phtml, line: 136
 msgid "Ms."
@@ -10999,9 +11095,9 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Affiliates.php, line: 5546
 # File: module/ages/src/Controller/Agents.php, line: 2098
-# File: module/ages/src/Controller/Agents.php, line: 4281
-# File: module/ages/src/Controller/Agents.php, line: 10840
-# File: module/ages/src/Controller/Agents.php, line: 13407
+# File: module/ages/src/Controller/Agents.php, line: 4282
+# File: module/ages/src/Controller/Agents.php, line: 10845
+# File: module/ages/src/Controller/Agents.php, line: 13414
 # File: module/ages/src/Controller/CMS.php, line: 9398
 # File: module/ages/src/Controller/Cruises.php, line: 2227
 # File: module/ages/src/Controller/Hotels.php, line: 1201
@@ -11026,8 +11122,8 @@ msgstr ""
 # File: module/ages/src/Controller/Reports.php, line: 3861
 # File: module/ages/src/Controller/Reports.php, line: 7675
 # File: module/ages/src/Controller/Reports.php, line: 12318
-# File: module/ages/src/Controller/SubAgents.php, line: 3997
-# File: module/ages/src/Controller/SubAgents.php, line: 6564
+# File: module/ages/src/Controller/SubAgents.php, line: 4000
+# File: module/ages/src/Controller/SubAgents.php, line: 6569
 # File: module/ages/view/ages/cms/recommendedhotels_edit.phtml, line: 17
 # File: module/ages/view/ages/cms/recommendedhotels_edit.phtml, line: 18
 # File: module/ages/view/ages/cms/recommendedhotels_edit.phtml, line: 19
@@ -11657,82 +11753,82 @@ msgstr ""
 msgid "No Business Unit assigned"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 4124
-# File: module/ages/src/Controller/Agents.php, line: 10655
-# File: module/ages/src/Controller/Agents.php, line: 13225
-# File: module/ages/src/Controller/SubAgents.php, line: 3862
-# File: module/ages/src/Controller/SubAgents.php, line: 6429
+# File: module/ages/src/Controller/Agents.php, line: 4125
+# File: module/ages/src/Controller/Agents.php, line: 10660
+# File: module/ages/src/Controller/Agents.php, line: 13232
+# File: module/ages/src/Controller/SubAgents.php, line: 3865
+# File: module/ages/src/Controller/SubAgents.php, line: 6434
 msgid "All Executives"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 4804
+# File: module/ages/src/Controller/Agents.php, line: 4805
 # File: module/ages/src/Controller/Customers.php, line: 7894
 msgid "Column count doesn't match"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 4911
+# File: module/ages/src/Controller/Agents.php, line: 4912
 # File: module/ages/src/Controller/Customers.php, line: 8010
 msgid "Unable to find country"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 4917
+# File: module/ages/src/Controller/Agents.php, line: 4918
 # File: module/ages/src/Controller/Customers.php, line: 8016
 msgid "Unable to find state/zone"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 4923
+# File: module/ages/src/Controller/Agents.php, line: 4924
 # File: module/ages/src/Controller/Customers.php, line: 8022
 msgid "Unable to find city"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 4929
+# File: module/ages/src/Controller/Agents.php, line: 4930
 msgid "This is a sub agent of "
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5742
+# File: module/ages/src/Controller/Agents.php, line: 5744
 msgid "Hi"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5743
+# File: module/ages/src/Controller/Agents.php, line: 5745
 msgid "Activate My Subscription"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5747
+# File: module/ages/src/Controller/Agents.php, line: 5749
 msgid "Ready to Start? Complete Your Subscription and Become a Costamar Travel Agent Today!"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 msgid "Your Click & Book Subscription Is Almost Ready"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 msgid "We've already set up part of your profile, and now it's time for you to finalize your Click & Book subscription. Simply click the link below to complete your plan selection, confirm your subscription, and proceed with payment."
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 msgid "Once confirmed, you will have immediate access to Click & Book, unlocking seamless booking and management tools tailored to your needs."
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 msgid "Click the button above to finalize your setup and unlock fill access."
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 msgid "If you have any questions, feel free to reach out. We are here to help."
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5750
+# File: module/ages/src/Controller/Agents.php, line: 5752
 # File: module/ages/src/Controller/LoginController.php, line: 894
 msgid "Thanks"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5751
+# File: module/ages/src/Controller/Agents.php, line: 5753
 msgid "Ready to Start? Click & Book Awaits! Complete your subscription and start using Click & Book today!"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5856
-# File: module/ages/src/Controller/Agents.php, line: 6008
-# File: module/ages/src/Controller/Agents.php, line: 13708
+# File: module/ages/src/Controller/Agents.php, line: 5858
+# File: module/ages/src/Controller/Agents.php, line: 6010
+# File: module/ages/src/Controller/Agents.php, line: 13715
 # File: module/ages/src/Controller/CMS.php, line: 9051
 # File: module/ages/src/Controller/CMS.php, line: 11683
 # File: module/ages/src/Controller/CMS.php, line: 12537
@@ -11756,20 +11852,20 @@ msgstr ""
 # File: module/ages/src/Controller/Newsletter.php, line: 5551
 # File: module/ages/src/Controller/ServiceFees.php, line: 1389
 # File: module/ages/src/Controller/SubAgents.php, line: 473
-# File: module/ages/src/Controller/SubAgents.php, line: 6932
+# File: module/ages/src/Controller/SubAgents.php, line: 6937
 # File: module/ages/view/ages/newsletter/exceptions.phtml, line: 21
 msgid "All Agents"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 5902
-# File: module/ages/src/Controller/Agents.php, line: 6054
+# File: module/ages/src/Controller/Agents.php, line: 5904
+# File: module/ages/src/Controller/Agents.php, line: 6056
 # File: module/ages/src/Controller/SubAgents.php, line: 514
 msgid "All Sub Agents"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 9706
-# File: module/ages/src/Controller/Agents.php, line: 11128
-# File: module/ages/src/Controller/Agents.php, line: 13380
+# File: module/ages/src/Controller/Agents.php, line: 9711
+# File: module/ages/src/Controller/Agents.php, line: 11133
+# File: module/ages/src/Controller/Agents.php, line: 13387
 # File: module/ages/src/Controller/CMS.php, line: 3229
 # File: module/ages/src/Controller/CMS.php, line: 3358
 # File: module/ages/src/Controller/CMS.php, line: 4852
@@ -11780,7 +11876,7 @@ msgstr ""
 msgid "All Languages"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 9840
+# File: module/ages/src/Controller/Agents.php, line: 9845
 # File: module/ages/src/Controller/Customers.php, line: 9155
 # File: module/ages/view/ages/customers/cancellationrequests.phtml, line: 57
 # File: module/ages/view/ages/customers/dropboxsign.phtml, line: 52
@@ -11806,7 +11902,7 @@ msgstr ""
 msgid "View"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 9843
+# File: module/ages/src/Controller/Agents.php, line: 9848
 # File: module/ages/src/Controller/Customers.php, line: 9158
 # File: module/ages/view/ages/agents/edit_leads.phtml, line: 154
 # File: module/ages/view/ages/cms/regions_details_edit.phtml, line: 47
@@ -12040,46 +12136,46 @@ msgstr ""
 msgid "Update"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 10932
-# File: module/ages/src/Controller/Agents.php, line: 13499
+# File: module/ages/src/Controller/Agents.php, line: 10937
+# File: module/ages/src/Controller/Agents.php, line: 13506
 # File: module/ages/src/Controller/Packages.php, line: 406
-# File: module/ages/src/Controller/SubAgents.php, line: 4112
-# File: module/ages/src/Controller/SubAgents.php, line: 6679
+# File: module/ages/src/Controller/SubAgents.php, line: 4115
+# File: module/ages/src/Controller/SubAgents.php, line: 6684
 # File: module/setup/src/Controller/citypairs.php, line: 319
 msgid "Default"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 13712
-# File: module/ages/src/Controller/SubAgents.php, line: 6936
+# File: module/ages/src/Controller/Agents.php, line: 13719
+# File: module/ages/src/Controller/SubAgents.php, line: 6941
 msgid "Enabled Agents"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 13716
-# File: module/ages/src/Controller/SubAgents.php, line: 6940
+# File: module/ages/src/Controller/Agents.php, line: 13723
+# File: module/ages/src/Controller/SubAgents.php, line: 6945
 msgid "Disabled Agents"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 13720
-# File: module/ages/src/Controller/SubAgents.php, line: 6944
+# File: module/ages/src/Controller/Agents.php, line: 13727
+# File: module/ages/src/Controller/SubAgents.php, line: 6949
 # File: module/ages/view/ages/reports/agentsbycompany.phtml, line: 27
 msgid "Agents Pending Review"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 13740
-# File: module/ages/src/Controller/SubAgents.php, line: 6964
+# File: module/ages/src/Controller/Agents.php, line: 13747
+# File: module/ages/src/Controller/SubAgents.php, line: 6969
 msgid "No Company Assigned"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 13779
-# File: module/ages/src/Controller/Agents.php, line: 13932
-# File: module/ages/src/Controller/Agents.php, line: 14126
+# File: module/ages/src/Controller/Agents.php, line: 13786
+# File: module/ages/src/Controller/Agents.php, line: 13939
+# File: module/ages/src/Controller/Agents.php, line: 14133
 # File: module/ages/src/Controller/CMS.php, line: 9493
 # File: module/ages/src/Controller/CMS.php, line: 9543
-# File: module/ages/src/Controller/SubAgents.php, line: 7006
+# File: module/ages/src/Controller/SubAgents.php, line: 7011
 msgid "All Agent Types"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 14497
+# File: module/ages/src/Controller/Agents.php, line: 14504
 # File: module/ages/view/ages/affiliates/add.phtml, line: 44
 # File: module/ages/view/ages/affiliates/edit.phtml, line: 44
 # File: module/ages/view/ages/agents/add_transactions.phtml, line: 29
@@ -12094,7 +12190,7 @@ msgstr ""
 msgid "Credit"
 msgstr ""
 #
-# File: module/ages/src/Controller/Agents.php, line: 14501
+# File: module/ages/src/Controller/Agents.php, line: 14508
 # File: module/ages/view/ages/affiliates/add.phtml, line: 45
 # File: module/ages/view/ages/affiliates/edit.phtml, line: 45
 # File: module/ages/view/ages/agents/add_transactions.phtml, line: 27
@@ -15413,7 +15509,7 @@ msgstr ""
 msgid "Fixed Price"
 msgstr ""
 #
-# File: module/ages/src/Controller/SubAgents.php, line: 4291
+# File: module/ages/src/Controller/SubAgents.php, line: 4294
 msgid "No Company"
 msgstr ""
 #
@@ -15628,12 +15724,6 @@ msgstr ""
 # File: module/setup/view/packages/wamos.phtml, line: 16
 # File: module/setup/view/packages/wamos.phtml, line: 17
 msgid "User"
-msgstr ""
-#
-# File: module/ages/src/Controller/Users.php, line: 7078
-# File: module/ages/view/ages/agents/report.phtml, line: 727
-# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 22
-msgid "Reservation"
 msgstr ""
 #
 # File: module/ages/src/Controller/Users.php, line: 7079
@@ -27620,6 +27710,13 @@ msgstr ""
 # File: module/ages/view/ages/sub-agents/add_permissions.phtml, line: 146
 # File: module/ages/view/ages/sub-agents/edit_permissions.phtml, line: 158
 msgid "Disable fraud check"
+msgstr ""
+#
+# File: module/ages/view/ages/agents/add_permissions.phtml, line: 143
+# File: module/ages/view/ages/agents/edit_permissions.phtml, line: 145
+# File: module/ages/view/ages/sub-agents/add_permissions.phtml, line: 147
+# File: module/ages/view/ages/sub-agents/edit_permissions.phtml, line: 159
+msgid "Fraudulent Agent"
 msgstr ""
 #
 # File: module/ages/view/ages/agents/add_recurringplanevents.phtml, line: 10
