@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 11:30-0500\n"
+"POT-Creation-Date: 2026-12-05 07:11-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25726,7 +25726,7 @@ msgstr ""
 # File: module/setup/view/settings/paymentsexclude_add.phtml, line: 28
 # File: module/setup/view/settings/paymentsexclude_edit.phtml, line: 31
 # File: module/setup/view/settings/realtimepayments_edit.phtml, line: 29
-# File: module/setup/view/settings/settings.phtml, line: 2416
+# File: module/setup/view/settings/settings.phtml, line: 2449
 # File: module/setup/view/settings/states_edit.phtml, line: 138
 msgid "Submit"
 msgstr ""
@@ -66455,6 +66455,42 @@ msgstr ""
 # File: module/setup/view/settings/settings.phtml, line: 2411
 # File: module/setup/view/settings/settings.phtml, line: 2412
 msgid "Send Accounts Receivable Cash Alerts To ((empty) AR e-mails, ;-separated. Per-company override through NotificationRecipients, like the other alert e-mails)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2421
+msgid "Deadline Alerts Enabled"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2425
+msgid "Deadline Alert Days (5))"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2426
+msgid "Deadline Alert Days (5)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2429
+# File: module/setup/view/settings/settings.phtml, line: 2430
+msgid "Deadline Aert Sender Email Address (noreply@clickandbook.com)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2433
+# File: module/setup/view/settings/settings.phtml, line: 2434
+msgid "Deadline Alert Portal URL (https://clickandbook.com/ Base of the View reservation and pay button)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2437
+# File: module/setup/view/settings/settings.phtml, line: 2438
+msgid "Deadline Alert Agency Emails To"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2441
+# File: module/setup/view/settings/settings.phtml, line: 2442
+msgid "Deadline Alert Since (Timestamp)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2445
+msgid "Note: The new command still reads two of the old ones Send Auto Cancellation Emails To for the staff recipients, and Number of warning days, at migrate, to set the first stage. It ignores Automatic Cancell Reservation if not paid ; only Deadline Alerts Enabled switches it on."
 msgstr ""
 #
 # File: module/setup/view/settings/states_edit.phtml, line: 106
