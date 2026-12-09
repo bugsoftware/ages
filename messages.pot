@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 03:10-0500\n"
+"POT-Creation-Date: 2026-12-09 09:30-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2729,6 +2729,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/checkincruises.phtml, line: 32
 # File: module/ages/src/Controller/Templates/checkintransfers.phtml, line: 34
 # File: module/ages/src/Controller/Templates/payments.phtml, line: 32
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 121
 # File: module/ages/view/ages/activities/checkin.phtml, line: 34
 # File: module/ages/view/ages/activities/listreservations.phtml, line: 20
 # File: module/ages/view/ages/air/checkin.phtml, line: 34
@@ -2813,6 +2814,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/settlement.phtml, line: 166
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 1070
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 106
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 124
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 141
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 16944
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 18473
@@ -4835,6 +4837,7 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/notification_newsletters.phtml, line: 43
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 120
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 138
 # File: module/ages/src/Controller/Newsletter.php, line: 7280
 # File: module/ages/src/Controller/Reports.php, line: 4674
 # File: module/ages/view/ages/activities/analysis.phtml, line: 18
@@ -6885,6 +6888,8 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 497
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 710
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 95
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 111
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 497
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 710
 # File: module/ages/view/ages/agents/add_airsearches.phtml, line: 12
@@ -6927,6 +6932,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 559
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 712
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 114
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 132
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 559
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 712
 # File: module/ages/view/ages/customers/travelling.phtml, line: 32
@@ -9320,6 +9326,7 @@ msgid "This reservation is now under cancellation penalty"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 36
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 39
 msgid "Last day"
 msgstr ""
 #
@@ -9331,33 +9338,40 @@ msgid "Cancellation charges start on %s"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 39
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 41
 msgid "1 day left"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 42
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 43
 #, php-format
 msgid "%s days left"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 51
 #, php-format
 msgid "Dear %s,"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 51
 msgid "Dear agent,"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 55
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 65
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 121
 msgid "Payment pending"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 63
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 73
 msgid "TEST - sent from the console, the agent did not receive this message."
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 65
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 75
 # File: module/ages/src/Controller/Users.php, line: 7078
 # File: module/ages/view/ages/agents/report.phtml, line: 727
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 22
@@ -9861,6 +9875,112 @@ msgstr ""
 # File: module/ages/view/ages/dynamic-packaging/supplierpaymentspay.phtml, line: 131
 # File: module/ages/view/ages/dynamic-packaging/supplierpaymentsunknown.phtml, line: 129
 msgid "Payment Refund"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 30
+msgid "Not ticketed"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 31
+msgid "The tickets have not been issued yet"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 37
+msgid "Expired"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 46
+msgid "The ticketing time limit has passed"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 46
+#, php-format
+msgid "Ticket by %s"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 48
+#, php-format
+msgid "The flight departs on %s"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 65
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 75
+msgid "Ticket pending"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 79
+msgid "Internal copy of the notice sent to the agent: the PNR below has not been ticketed."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 82
+#, php-format
+msgid "The PNR %s of reservation #%s has not been ticketed yet."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 84
+#, php-format
+msgid "The ticketing time limit set by the airline (%s) has passed. The airline may cancel the reservation at any time."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 86
+#, php-format
+msgid "The airline set %s as the last day to issue the tickets. If they are not issued by then, the airline can cancel the reservation and the fare is no longer guaranteed."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 88
+msgid "An unticketed reservation can be cancelled by the airline and its fare is not guaranteed until the tickets are issued."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 90
+msgid "Please issue the tickets, or complete the payment so they can be issued, as soon as possible."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 95
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 114
+msgid "Ticketing time limit"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 106
+# File: module/ages/src/Controller/CMS.php, line: 17339
+# File: module/ages/src/Controller/Customers.php, line: 1472
+# File: module/ages/src/Controller/Customers.php, line: 1671
+# File: module/ages/src/Controller/Customers.php, line: 1850
+# File: module/ages/view/ages/affiliates/add.phtml, line: 94
+# File: module/ages/view/ages/affiliates/edit.phtml, line: 94
+# File: module/ages/view/ages/agents/add.phtml, line: 168
+# File: module/ages/view/ages/agents/edit.phtml, line: 153
+# File: module/ages/view/ages/air/backendreport.phtml, line: 5
+# File: module/ages/view/ages/cms/pagesfromthe_add.phtml, line: 44
+# File: module/ages/view/ages/cms/pagesfromthe_edit.phtml, line: 47
+# File: module/ages/view/ages/packages/add.phtml, line: 161
+# File: module/ages/view/ages/packages/edit.phtml, line: 267
+# File: module/ages/view/ages/packages/edit.phtml, line: 269
+# File: module/ages/view/ages/reports/flights.phtml, line: 5
+# File: module/ages/view/ages/reports/flights.phtml, line: 153
+# File: module/ages/view/ages/service-fees/recurringplans_add.phtml, line: 82
+# File: module/ages/view/ages/service-fees/recurringplans_edit.phtml, line: 80
+# File: module/ages/view/ages/sub-agents/add.phtml, line: 165
+# File: module/ages/view/ages/sub-agents/edit.phtml, line: 156
+# File: module/setup/view/index/index.phtml, line: 81
+# File: module/setup/view/settings/countries_edit.phtml, line: 71
+# File: module/setup/view/settings/states_edit.phtml, line: 64
+msgid "Flights"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 116
+msgid "Ticketing status"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 118
+msgid "Last error"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 150
+msgid "View reservation"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 152
+msgid "This is an automated reminder. If the tickets have already been issued, please disregard this message."
 msgstr ""
 #
 # File: module/ages/src/Controller/Activities.php, line: 244
@@ -13504,32 +13624,6 @@ msgstr ""
 #
 # File: module/ages/src/Controller/CMS.php, line: 17331
 msgid "Packages / Tours and Activities"
-msgstr ""
-#
-# File: module/ages/src/Controller/CMS.php, line: 17339
-# File: module/ages/src/Controller/Customers.php, line: 1472
-# File: module/ages/src/Controller/Customers.php, line: 1671
-# File: module/ages/src/Controller/Customers.php, line: 1850
-# File: module/ages/view/ages/affiliates/add.phtml, line: 94
-# File: module/ages/view/ages/affiliates/edit.phtml, line: 94
-# File: module/ages/view/ages/agents/add.phtml, line: 168
-# File: module/ages/view/ages/agents/edit.phtml, line: 153
-# File: module/ages/view/ages/air/backendreport.phtml, line: 5
-# File: module/ages/view/ages/cms/pagesfromthe_add.phtml, line: 44
-# File: module/ages/view/ages/cms/pagesfromthe_edit.phtml, line: 47
-# File: module/ages/view/ages/packages/add.phtml, line: 161
-# File: module/ages/view/ages/packages/edit.phtml, line: 267
-# File: module/ages/view/ages/packages/edit.phtml, line: 269
-# File: module/ages/view/ages/reports/flights.phtml, line: 5
-# File: module/ages/view/ages/reports/flights.phtml, line: 153
-# File: module/ages/view/ages/service-fees/recurringplans_add.phtml, line: 82
-# File: module/ages/view/ages/service-fees/recurringplans_edit.phtml, line: 80
-# File: module/ages/view/ages/sub-agents/add.phtml, line: 165
-# File: module/ages/view/ages/sub-agents/edit.phtml, line: 156
-# File: module/setup/view/index/index.phtml, line: 81
-# File: module/setup/view/settings/countries_edit.phtml, line: 71
-# File: module/setup/view/settings/states_edit.phtml, line: 64
-msgid "Flights"
 msgstr ""
 #
 # File: module/ages/src/Controller/CMS.php, line: 17351
@@ -25640,7 +25734,7 @@ msgstr ""
 # File: module/setup/view/settings/paymentsexclude_add.phtml, line: 28
 # File: module/setup/view/settings/paymentsexclude_edit.phtml, line: 31
 # File: module/setup/view/settings/realtimepayments_edit.phtml, line: 29
-# File: module/setup/view/settings/settings.phtml, line: 2449
+# File: module/setup/view/settings/settings.phtml, line: 2500
 # File: module/setup/view/settings/states_edit.phtml, line: 138
 msgid "Submit"
 msgstr ""
@@ -66405,6 +66499,57 @@ msgstr ""
 #
 # File: module/setup/view/settings/settings.phtml, line: 2445
 msgid "Note: The new command still reads two of the old ones Send Auto Cancellation Emails To for the staff recipients, and Number of warning days, at migrate, to set the first stage. It ignores Automatic Cancell Reservation if not paid ; only Deadline Alerts Enabled switches it on."
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2454
+msgid "Enable Ticket Pending Alerts"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2458
+# File: module/setup/view/settings/settings.phtml, line: 2459
+msgid "Ticket Pending Alert Days (3,1,0)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2462
+# File: module/setup/view/settings/settings.phtml, line: 2463
+msgid "Ticket Pending After Hours (24)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2466
+# File: module/setup/view/settings/settings.phtml, line: 2467
+msgid "Ticket Pending Max Age Days (30)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2470
+# File: module/setup/view/settings/settings.phtml, line: 2471
+msgid "Ticket Pending Probe Hours (12)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2478
+msgid "Ticket Pending Push"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2482
+msgid "Ticket Pending From Email (noreply@clickandbook.com) "
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2483
+msgid "Ticket Pending From Email (noreply@clickandbook.com)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2486
+# File: module/setup/view/settings/settings.phtml, line: 2487
+msgid "Ticket Pending Portal Url (https://clickandbook.com/)"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2490
+# File: module/setup/view/settings/settings.phtml, line: 2491
+msgid "Ticket Pending Emails To"
+msgstr ""
+#
+# File: module/setup/view/settings/settings.phtml, line: 2494
+# File: module/setup/view/settings/settings.phtml, line: 2495
+msgid "Ticket Pending Agency Emails To"
 msgstr ""
 #
 # File: module/setup/view/settings/states_edit.phtml, line: 106
