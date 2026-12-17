@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 12:16-0500\n"
+"POT-Creation-Date: 2026-12-17 11:45-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2815,6 +2815,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/voucher.phtml, line: 1070
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 106
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 124
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 90
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 141
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 16944
 # File: module/ages/src/Controller/DynamicPackaging.php, line: 18473
@@ -4841,6 +4842,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/notification_newsletters.phtml, line: 43
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 120
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 138
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 104
 # File: module/ages/src/Controller/Newsletter.php, line: 7280
 # File: module/ages/src/Controller/Reports.php, line: 4674
 # File: module/ages/view/ages/activities/analysis.phtml, line: 18
@@ -5577,6 +5579,7 @@ msgid "Dining Selection"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/reservation.phtml, line: 277
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 82
 # File: module/ages/view/ages/cruises/pricing.phtml, line: 14
 msgid "Cabin"
 msgstr ""
@@ -6936,6 +6939,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 712
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 114
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 132
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 98
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 559
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 712
 # File: module/ages/view/ages/customers/travelling.phtml, line: 32
@@ -7869,6 +7873,7 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 2602
 # File: module/ages/src/Controller/Templates/voucher3.phtml, line: 50
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 76
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 2602
 # File: module/ages/view/ages/cms/pagescruises.phtml, line: 26
 # File: module/ages/view/ages/cms/pagescruises_add.phtml, line: 12
@@ -8022,6 +8027,8 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 2732
 # File: module/ages/src/Controller/Templates/voucher3.phtml, line: 180
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 69
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 86
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 2732
 # File: module/ages/view/ages/cruises/viewdetails.phtml, line: 30
 # File: module/ages/view/ages/packages/add.phtml, line: 251
@@ -9330,6 +9337,7 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 36
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 39
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 25
 msgid "Last day"
 msgstr ""
 #
@@ -9342,23 +9350,27 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 39
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 41
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 27
 msgid "1 day left"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 42
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 43
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 29
 #, php-format
 msgid "%s days left"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 51
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 32
 #, php-format
 msgid "Dear %s,"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 51
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 32
 msgid "Dear agent,"
 msgstr ""
 #
@@ -9370,11 +9382,13 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 63
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 73
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 50
 msgid "TEST - sent from the console, the agent did not receive this message."
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 65
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 75
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 52
 # File: module/ages/src/Controller/Users.php, line: 7078
 # File: module/ages/view/ages/agents/report.phtml, line: 727
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 22
@@ -9421,10 +9435,12 @@ msgid "Check-out"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 132
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 116
 msgid "View reservation and pay"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 134
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 118
 msgid "This is an automated reminder. If the payment has already been made, please disregard this message."
 msgstr ""
 #
@@ -9984,6 +10000,46 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 152
 msgid "This is an automated reminder. If the tickets have already been issued, please disregard this message."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 31
+#, php-format
+msgid "The cabin is held until %s"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 42
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 52
+msgid "Deposit due"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 56
+msgid "Internal copy: this Costa booking is an option. Pay the deposit to Costa before it expires, or the cabin is released."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 59
+#, php-format
+msgid "Your cruise reservation #%s is held with the cruise line as an option until %s. The deposit has to be paid by that date: if it is not, the cruise line releases the cabin."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 60
+msgid "Please pay the deposit before that date."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 65
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 85
+msgid "Option expires"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 80
+msgid "Sailing"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 84
+msgid "Cruise line booking"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 88
+msgid "Balance due"
 msgstr ""
 #
 # File: module/ages/src/Controller/Activities.php, line: 244
@@ -12439,7 +12495,7 @@ msgstr ""
 # File: module/setup/view/trains/travelport.phtml, line: 101
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 72
 # File: module/setup/view/transfers/actiontravel.phtml, line: 63
-# File: module/setup/view/transfers/daytrip.phtml, line: 60
+# File: module/setup/view/transfers/daytrip.phtml, line: 118
 # File: module/setup/view/transfers/didatravel.phtml, line: 63
 # File: module/setup/view/transfers/flix.phtml, line: 116
 # File: module/setup/view/transfers/gltours.phtml, line: 62
@@ -12450,6 +12506,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 62
 # File: module/setup/view/transfers/trapsatur.phtml, line: 76
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 74
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 157
 msgid "Update"
 msgstr ""
 #
@@ -17993,6 +18050,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 23
 # File: module/setup/view/transfers/trapsatur.phtml, line: 27
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 26
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 18
 msgid "Affiliate"
 msgstr ""
 #
@@ -23492,6 +23550,8 @@ msgstr ""
 # File: module/setup/view/transfers/flix.phtml, line: 53
 # File: module/setup/view/transfers/mozio.phtml, line: 53
 # File: module/setup/view/transfers/mozio.phtml, line: 54
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 102
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 103
 msgid "Markup"
 msgstr ""
 #
@@ -44268,6 +44328,8 @@ msgstr ""
 # File: module/ages/view/ages/reports/airlines.phtml, line: 76
 # File: module/ages/view/ages/reports/sales.phtml, line: 48
 # File: module/setup/view/cruises/sabre.phtml, line: 65
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 32
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 33
 msgid "Agent Email"
 msgstr ""
 #
@@ -44873,6 +44935,8 @@ msgstr ""
 #
 # File: module/ages/view/ages/reports/sales.phtml, line: 47
 # File: module/setup/view/cruises/sabre.phtml, line: 64
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 37
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 38
 msgid "Agent Name"
 msgstr ""
 #
@@ -47951,6 +48015,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 26
 # File: module/setup/view/transfers/trapsatur.phtml, line: 30
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 29
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 21
 msgid "Default - All Affiliates"
 msgstr ""
 #
@@ -48930,8 +48995,8 @@ msgstr ""
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 35
 # File: module/setup/view/transfers/actiontravel.phtml, line: 40
 # File: module/setup/view/transfers/actiontravel.phtml, line: 41
-# File: module/setup/view/transfers/daytrip.phtml, line: 37
-# File: module/setup/view/transfers/daytrip.phtml, line: 38
+# File: module/setup/view/transfers/daytrip.phtml, line: 95
+# File: module/setup/view/transfers/daytrip.phtml, line: 96
 # File: module/setup/view/transfers/didatravel.phtml, line: 36
 # File: module/setup/view/transfers/didatravel.phtml, line: 37
 # File: module/setup/view/transfers/flix.phtml, line: 93
@@ -48952,6 +49017,8 @@ msgstr ""
 # File: module/setup/view/transfers/trapsatur.phtml, line: 54
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 47
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 48
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 134
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 135
 msgid "B2B Markup"
 msgstr ""
 #
@@ -49316,8 +49383,8 @@ msgstr ""
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 38
 # File: module/setup/view/transfers/actiontravel.phtml, line: 43
 # File: module/setup/view/transfers/actiontravel.phtml, line: 44
-# File: module/setup/view/transfers/daytrip.phtml, line: 40
-# File: module/setup/view/transfers/daytrip.phtml, line: 41
+# File: module/setup/view/transfers/daytrip.phtml, line: 98
+# File: module/setup/view/transfers/daytrip.phtml, line: 99
 # File: module/setup/view/transfers/didatravel.phtml, line: 40
 # File: module/setup/view/transfers/didatravel.phtml, line: 41
 # File: module/setup/view/transfers/flix.phtml, line: 96
@@ -49338,6 +49405,8 @@ msgstr ""
 # File: module/setup/view/transfers/trapsatur.phtml, line: 57
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 51
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 52
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 137
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 138
 msgid "B2C Markup"
 msgstr ""
 #
@@ -49701,8 +49770,8 @@ msgstr ""
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 41
 # File: module/setup/view/transfers/actiontravel.phtml, line: 46
 # File: module/setup/view/transfers/actiontravel.phtml, line: 47
-# File: module/setup/view/transfers/daytrip.phtml, line: 43
-# File: module/setup/view/transfers/daytrip.phtml, line: 44
+# File: module/setup/view/transfers/daytrip.phtml, line: 101
+# File: module/setup/view/transfers/daytrip.phtml, line: 102
 # File: module/setup/view/transfers/didatravel.phtml, line: 44
 # File: module/setup/view/transfers/didatravel.phtml, line: 45
 # File: module/setup/view/transfers/flix.phtml, line: 99
@@ -49723,6 +49792,8 @@ msgstr ""
 # File: module/setup/view/transfers/trapsatur.phtml, line: 60
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 55
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 56
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 140
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 141
 msgid "Search Timeout"
 msgstr ""
 #
@@ -50088,8 +50159,8 @@ msgstr ""
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 46
 # File: module/setup/view/transfers/actiontravel.phtml, line: 49
 # File: module/setup/view/transfers/actiontravel.phtml, line: 50
-# File: module/setup/view/transfers/daytrip.phtml, line: 46
-# File: module/setup/view/transfers/daytrip.phtml, line: 47
+# File: module/setup/view/transfers/daytrip.phtml, line: 104
+# File: module/setup/view/transfers/daytrip.phtml, line: 105
 # File: module/setup/view/transfers/didatravel.phtml, line: 48
 # File: module/setup/view/transfers/didatravel.phtml, line: 49
 # File: module/setup/view/transfers/flix.phtml, line: 102
@@ -50110,6 +50181,8 @@ msgstr ""
 # File: module/setup/view/transfers/trapsatur.phtml, line: 63
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 59
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 60
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 143
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 144
 msgid "Search Order"
 msgstr ""
 #
@@ -50367,8 +50440,8 @@ msgstr ""
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 67
 # File: module/setup/view/transfers/actiontravel.phtml, line: 56
 # File: module/setup/view/transfers/actiontravel.phtml, line: 58
-# File: module/setup/view/transfers/daytrip.phtml, line: 53
-# File: module/setup/view/transfers/daytrip.phtml, line: 55
+# File: module/setup/view/transfers/daytrip.phtml, line: 111
+# File: module/setup/view/transfers/daytrip.phtml, line: 113
 # File: module/setup/view/transfers/didatravel.phtml, line: 56
 # File: module/setup/view/transfers/didatravel.phtml, line: 58
 # File: module/setup/view/transfers/flix.phtml, line: 109
@@ -50389,6 +50462,8 @@ msgstr ""
 # File: module/setup/view/transfers/trapsatur.phtml, line: 71
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 67
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 69
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 150
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 152
 msgid "Emergency Contacts"
 msgstr ""
 #
@@ -50596,7 +50671,7 @@ msgstr ""
 # File: module/setup/view/trains/travelport.phtml, line: 184
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 141
 # File: module/setup/view/transfers/actiontravel.phtml, line: 123
-# File: module/setup/view/transfers/daytrip.phtml, line: 114
+# File: module/setup/view/transfers/daytrip.phtml, line: 172
 # File: module/setup/view/transfers/didatravel.phtml, line: 123
 # File: module/setup/view/transfers/flix.phtml, line: 242
 # File: module/setup/view/transfers/gltours.phtml, line: 122
@@ -50607,6 +50682,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 122
 # File: module/setup/view/transfers/trapsatur.phtml, line: 142
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 137
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 229
 msgid "Please enter B2B markup"
 msgstr ""
 #
@@ -50912,7 +50988,7 @@ msgstr ""
 # File: module/setup/view/trains/travelport.phtml, line: 205
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 147
 # File: module/setup/view/transfers/actiontravel.phtml, line: 126
-# File: module/setup/view/transfers/daytrip.phtml, line: 117
+# File: module/setup/view/transfers/daytrip.phtml, line: 175
 # File: module/setup/view/transfers/didatravel.phtml, line: 126
 # File: module/setup/view/transfers/flix.phtml, line: 245
 # File: module/setup/view/transfers/gltours.phtml, line: 125
@@ -50923,6 +50999,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 125
 # File: module/setup/view/transfers/trapsatur.phtml, line: 145
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 143
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 232
 msgid "Please enter B2C markup"
 msgstr ""
 #
@@ -51117,7 +51194,7 @@ msgstr ""
 # File: module/setup/view/trains/travelport.phtml, line: 208
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 150
 # File: module/setup/view/transfers/actiontravel.phtml, line: 129
-# File: module/setup/view/transfers/daytrip.phtml, line: 120
+# File: module/setup/view/transfers/daytrip.phtml, line: 178
 # File: module/setup/view/transfers/didatravel.phtml, line: 129
 # File: module/setup/view/transfers/flix.phtml, line: 248
 # File: module/setup/view/transfers/gltours.phtml, line: 128
@@ -51128,6 +51205,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 128
 # File: module/setup/view/transfers/trapsatur.phtml, line: 148
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 146
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 235
 msgid "Please enter search time out"
 msgstr ""
 #
@@ -51322,7 +51400,7 @@ msgstr ""
 # File: module/setup/view/trains/travelport.phtml, line: 211
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 153
 # File: module/setup/view/transfers/actiontravel.phtml, line: 132
-# File: module/setup/view/transfers/daytrip.phtml, line: 123
+# File: module/setup/view/transfers/daytrip.phtml, line: 181
 # File: module/setup/view/transfers/didatravel.phtml, line: 132
 # File: module/setup/view/transfers/flix.phtml, line: 251
 # File: module/setup/view/transfers/gltours.phtml, line: 131
@@ -51333,6 +51411,7 @@ msgstr ""
 # File: module/setup/view/transfers/shuttlefare.phtml, line: 131
 # File: module/setup/view/transfers/trapsatur.phtml, line: 151
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 149
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 238
 msgid "Please enter search order"
 msgstr ""
 #
@@ -51487,6 +51566,8 @@ msgstr ""
 # File: module/setup/view/transfers/mozio.phtml, line: 17
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 37
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 38
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 52
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 53
 msgid "API Key"
 msgstr ""
 #
@@ -51515,7 +51596,7 @@ msgstr ""
 # File: module/setup/view/hotels/symrooms.phtml, line: 164
 # File: module/setup/view/hotels/yalago.phtml, line: 187
 # File: module/setup/view/hotels/zoytrip.phtml, line: 115
-# File: module/setup/view/transfers/daytrip.phtml, line: 108
+# File: module/setup/view/transfers/daytrip.phtml, line: 166
 # File: module/setup/view/transfers/flix.phtml, line: 200
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 134
 msgid "Please enter API Key"
@@ -51589,7 +51670,7 @@ msgstr ""
 # File: module/setup/view/settings/b2bwallet.phtml, line: 203
 # File: module/setup/view/trains/travelport.phtml, line: 181
 # File: module/setup/view/transfers/a2btransfers.phtml, line: 135
-# File: module/setup/view/transfers/daytrip.phtml, line: 111
+# File: module/setup/view/transfers/daytrip.phtml, line: 169
 # File: module/setup/view/transfers/didatravel.phtml, line: 120
 # File: module/setup/view/transfers/gltours.phtml, line: 119
 # File: module/setup/view/transfers/hotelbeds.phtml, line: 218
@@ -53207,6 +53288,8 @@ msgstr ""
 # File: module/setup/view/settings/b2bwallet.phtml, line: 77
 # File: module/setup/view/transfers/flix.phtml, line: 48
 # File: module/setup/view/transfers/flix.phtml, line: 49
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 82
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 83
 msgid "Environment"
 msgstr ""
 #
@@ -57254,10 +57337,13 @@ msgid "Please enter Fare City Code (IATA)"
 msgstr ""
 #
 # File: module/setup/view/cruises/sabre.phtml, line: 168
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 217
 msgid "Please enter Agent Name"
 msgstr ""
 #
 # File: module/setup/view/cruises/sabre.phtml, line: 171
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 214
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 226
 msgid "Please enter Agent Email"
 msgstr ""
 #
@@ -67004,6 +67090,62 @@ msgstr ""
 msgid "Enable DayTrip - Transfers"
 msgstr ""
 #
+# File: module/setup/view/transfers/daytrip.phtml, line: 37
+# File: module/setup/view/transfers/daytrip.phtml, line: 38
+# File: module/setup/view/transfers/flix.phtml, line: 85
+# File: module/setup/view/transfers/flix.phtml, line: 86
+# File: module/setup/view/transfers/mozio.phtml, line: 20
+# File: module/setup/view/transfers/mozio.phtml, line: 21
+msgid "Sandbox API Key"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 42
+# File: module/setup/view/transfers/daytrip.phtml, line: 43
+msgid "Cancellation Policies Days"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 47
+# File: module/setup/view/transfers/daytrip.phtml, line: 48
+msgid "Cancellation Policies Hours"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 52
+# File: module/setup/view/transfers/daytrip.phtml, line: 53
+msgid "Environment (sandbox)"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 57
+# File: module/setup/view/transfers/daytrip.phtml, line: 58
+msgid "Production Host (https://papi.mydaytrip.com/partners)"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 62
+# File: module/setup/view/transfers/daytrip.phtml, line: 63
+msgid "Sandbox Host (https://papi-staging.dynamic-environment.mydaytrip.net/partners)"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 68
+msgid "Include Non English"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 72
+# File: module/setup/view/transfers/daytrip.phtml, line: 73
+msgid "Max Results (0)"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 77
+# File: module/setup/view/transfers/daytrip.phtml, line: 78
+msgid "Reprice Tolerance (10)"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 83
+msgid "Allow Confirmation on Flexible Dates"
+msgstr ""
+#
+# File: module/setup/view/transfers/daytrip.phtml, line: 88
+msgid "Enable Daytrip Hourly"
+msgstr ""
+#
 # File: module/setup/view/transfers/didatravel.phtml, line: 13
 msgid "Enable Dida Travel - Ground Transfer"
 msgstr ""
@@ -67029,6 +67171,8 @@ msgstr ""
 # File: module/setup/view/transfers/flix.phtml, line: 61
 # File: module/setup/view/transfers/mozio.phtml, line: 65
 # File: module/setup/view/transfers/mozio.phtml, line: 66
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 112
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 113
 msgid "Reprice Tolerance"
 msgstr ""
 #
@@ -67045,13 +67189,6 @@ msgstr ""
 # File: module/setup/view/transfers/flix.phtml, line: 81
 # File: module/setup/view/transfers/flix.phtml, line: 82
 msgid "Sandbox Password"
-msgstr ""
-#
-# File: module/setup/view/transfers/flix.phtml, line: 85
-# File: module/setup/view/transfers/flix.phtml, line: 86
-# File: module/setup/view/transfers/mozio.phtml, line: 20
-# File: module/setup/view/transfers/mozio.phtml, line: 21
-msgid "Sandbox API Key"
 msgstr ""
 #
 # File: module/setup/view/transfers/flix.phtml, line: 203
@@ -67320,6 +67457,8 @@ msgid "Cancellation Policy Hours- Cancellation notice margin (hours) - (How many
 msgstr ""
 #
 # File: module/setup/view/transfers/mozio.phtml, line: 91
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 72
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 73
 msgid "Cancellation Policy Hours"
 msgstr ""
 #
@@ -67373,6 +67512,86 @@ msgstr ""
 #
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 13
 msgid "Enable Your Transfer 24"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 13
+msgid "Enable Welcome Pickups - Transfers"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 42
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 43
+msgid "Agent Notify"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 47
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 48
+msgid "Agent Phone"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 57
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 58
+msgid "Api Key Staging"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 62
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 63
+msgid "B2b Markup"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 67
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 68
+msgid "Cancellation Policy Days"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 77
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 78
+msgid "Cancel Reason"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 87
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 88
+msgid "Host Production"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 92
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 93
+msgid "Host Staging"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 97
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 98
+msgid "Luggage Per Pax"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 107
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 108
+msgid "Notify Passenger"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 117
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 118
+msgid "Use Converted Prices"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 122
+msgid "Web hook oken "
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 123
+msgid "Web hook Token "
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 127
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 128
+msgid "Web hook Token Staging"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 220
+msgid "Please enter Agent Notify"
+msgstr ""
+#
+# File: module/setup/view/transfers/welcomepickups.phtml, line: 223
+msgid "Please enter Agent Phone"
 msgstr ""
 #
 # File: vendor/sendgrid/php-http-client/test/unit/ClientTest.php, line: 41
