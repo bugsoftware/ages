@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 11:26-0500\n"
+"POT-Creation-Date: 2026-12-30 11:40-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3211,6 +3211,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/checkincruises.phtml, line: 30
 # File: module/ages/src/Controller/Templates/reservation_v2.phtml, line: 2615
 # File: module/ages/src/Controller/Templates/voucher3.phtml, line: 63
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 49
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 2615
 # File: module/ages/view/ages/cms/featuredcruises_add.phtml, line: 12
 # File: module/ages/view/ages/cms/featuredcruises_edit.phtml, line: 12
@@ -4843,6 +4844,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 120
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 138
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 104
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 55
 # File: module/ages/src/Controller/Newsletter.php, line: 7280
 # File: module/ages/src/Controller/Reports.php, line: 4674
 # File: module/ages/view/ages/activities/analysis.phtml, line: 18
@@ -6940,6 +6942,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 114
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 132
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 98
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 52
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 559
 # File: module/ages/src/Templates/reservation_v2.phtml, line: 712
 # File: module/ages/view/ages/customers/travelling.phtml, line: 32
@@ -9364,6 +9367,8 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 51
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 32
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 79
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 87
 #, php-format
 msgid "Dear %s,"
 msgstr ""
@@ -9371,6 +9376,8 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 45
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 51
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 32
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 79
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 87
 msgid "Dear agent,"
 msgstr ""
 #
@@ -9389,6 +9396,7 @@ msgstr ""
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 65
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 75
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 52
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 74
 # File: module/ages/src/Controller/Users.php, line: 7078
 # File: module/ages/view/ages/agents/report.phtml, line: 727
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 22
@@ -9436,6 +9444,7 @@ msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_warning.phtml, line: 132
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 116
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 95
 msgid "View reservation and pay"
 msgstr ""
 #
@@ -9995,6 +10004,7 @@ msgid "Last error"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/ticket_pending.phtml, line: 150
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 85
 msgid "View reservation"
 msgstr ""
 #
@@ -10035,11 +10045,181 @@ msgid "Sailing"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 84
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 51
 msgid "Cruise line booking"
 msgstr ""
 #
 # File: module/ages/src/Controller/Templates/deadline_cruise.phtml, line: 88
 msgid "Balance due"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 18
+msgid "The cruise is paid in full."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 20
+#, php-format
+msgid "Balance pending: %s, due by %s."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 22
+#, php-format
+msgid "Balance pending: %s."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 27
+msgid "Payment approved"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 28
+msgid "The payment was approved"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 30
+msgid "Card declined"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 31
+msgid "The card was declined"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 34
+msgid "Check first"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 35
+msgid "We do not know if the card was charged"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 37
+msgid "Payment failed"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 38
+msgid "The cruise line could not process the payment"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 46
+# File: module/ages/view/ages/agents/add_giftcards.phtml, line: 12
+# File: module/ages/view/ages/agents/add_recurringplanevents.phtml, line: 12
+# File: module/ages/view/ages/agents/add_transactions.phtml, line: 13
+# File: module/ages/view/ages/agents/addtransaction.phtml, line: 17
+# File: module/ages/view/ages/agents/edit_giftcards.phtml, line: 12
+# File: module/ages/view/ages/agents/edit_recurringplanevents.phtml, line: 12
+# File: module/ages/view/ages/agents/edit_transactions.phtml, line: 13
+# File: module/ages/view/ages/agents/transactions.phtml, line: 37
+# File: module/ages/view/ages/customers/editgiftcards.phtml, line: 13
+# File: module/ages/view/ages/dynamic-packaging/supplierpayments.phtml, line: 338
+# File: module/ages/view/ages/dynamic-packaging/supplierpaymentspay.phtml, line: 341
+# File: module/ages/view/ages/dynamic-packaging/supplierpaymentsunknown.phtml, line: 340
+# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 1465
+# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 1498
+# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 3171
+# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 6154
+# File: module/ages/view/ages/gift-cards/add.phtml, line: 32
+# File: module/ages/view/ages/gift-cards/edit.phtml, line: 48
+# File: module/ages/view/ages/gift-cards/index.phtml, line: 26
+# File: module/ages/view/ages/gift-cards/search.phtml, line: 34
+# File: module/ages/view/ages/reports/b2bwallet.phtml, line: 37
+# File: module/ages/view/ages/reports/moneygram.phtml, line: 66
+# File: module/ages/view/ages/service-fees/recurringplanstransactions.phtml, line: 39
+# File: module/ages/view/ages/service-fees/transactionshistory.phtml, line: 36
+# File: module/ages/view/ages/sub-agents/add_giftcards.phtml, line: 12
+# File: module/ages/view/ages/sub-agents/add_recurringplanevents.phtml, line: 12
+# File: module/ages/view/ages/sub-agents/add_transactions.phtml, line: 13
+# File: module/ages/view/ages/sub-agents/edit_giftcards.phtml, line: 12
+# File: module/ages/view/ages/sub-agents/edit_recurringplanevents.phtml, line: 12
+# File: module/ages/view/ages/sub-agents/edit_transactions.phtml, line: 13
+msgid "Amount"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 47
+msgid "Card"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 47
+#, php-format
+msgid "ending in %s"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 48
+# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5734
+msgid "Cruise line"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 50
+msgid "Sails"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 56
+msgid "Failed attempts"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 56
+msgid "automatic payments stop after 3"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 72
+msgid "TEST - sent from the console, only to you."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 74
+msgid "Cruise payment"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 80
+#, php-format
+msgid "The payment of %s to %s on the card ending in %s was approved. The charge will appear on the card statement from the cruise line."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 82
+msgid "The cruise line confirmed the payment."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 88
+#, php-format
+msgid "The payment of %s to %s on the card ending in %s was declined, so it was not completed."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 89
+msgid "You can fix it in one of these ways:"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 91
+#, php-format
+msgid "Call the bank and ask them to approve a charge from %s, which may show as international. Then enter the same card again with the payment link."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 92
+msgid "Or enter a different card with the payment link."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 94
+msgid "The payment link is on the reservation page."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 97
+msgid "The agent was asked to call the bank or enter another card. Once a card is entered, the payment has to be sent again."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 99
+msgid "There was no clear answer from the cruise line. Check the booking in its portal before paying again: the card may have been charged. The agent was not notified."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 101
+msgid "This does not look like a problem with the card, so the agent was not notified. Review the message below before trying again."
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 105
+msgid "Message from the cruise line"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 116
+msgid "To send the payment again (console)"
+msgstr ""
+#
+# File: module/ages/src/Controller/Templates/cruise_payment_failed.phtml, line: 120
+msgid "This is an automated message."
 msgstr ""
 #
 # File: module/ages/src/Controller/Activities.php, line: 244
@@ -12362,7 +12542,7 @@ msgstr ""
 # File: module/setup/view/cruises/politours.phtml, line: 77
 # File: module/setup/view/cruises/princess.phtml, line: 63
 # File: module/setup/view/cruises/pullmantur.phtml, line: 89
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 222
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 227
 # File: module/setup/view/cruises/sabre.phtml, line: 84
 # File: module/setup/view/cruises/tourico.phtml, line: 156
 # File: module/setup/view/cruises/traveltek.phtml, line: 81
@@ -27097,39 +27277,6 @@ msgstr ""
 msgid "Giftcard"
 msgstr ""
 #
-# File: module/ages/view/ages/agents/add_giftcards.phtml, line: 12
-# File: module/ages/view/ages/agents/add_recurringplanevents.phtml, line: 12
-# File: module/ages/view/ages/agents/add_transactions.phtml, line: 13
-# File: module/ages/view/ages/agents/addtransaction.phtml, line: 17
-# File: module/ages/view/ages/agents/edit_giftcards.phtml, line: 12
-# File: module/ages/view/ages/agents/edit_recurringplanevents.phtml, line: 12
-# File: module/ages/view/ages/agents/edit_transactions.phtml, line: 13
-# File: module/ages/view/ages/agents/transactions.phtml, line: 37
-# File: module/ages/view/ages/customers/editgiftcards.phtml, line: 13
-# File: module/ages/view/ages/dynamic-packaging/supplierpayments.phtml, line: 338
-# File: module/ages/view/ages/dynamic-packaging/supplierpaymentspay.phtml, line: 341
-# File: module/ages/view/ages/dynamic-packaging/supplierpaymentsunknown.phtml, line: 340
-# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 1465
-# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 1498
-# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 3171
-# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 6154
-# File: module/ages/view/ages/gift-cards/add.phtml, line: 32
-# File: module/ages/view/ages/gift-cards/edit.phtml, line: 48
-# File: module/ages/view/ages/gift-cards/index.phtml, line: 26
-# File: module/ages/view/ages/gift-cards/search.phtml, line: 34
-# File: module/ages/view/ages/reports/b2bwallet.phtml, line: 37
-# File: module/ages/view/ages/reports/moneygram.phtml, line: 66
-# File: module/ages/view/ages/service-fees/recurringplanstransactions.phtml, line: 39
-# File: module/ages/view/ages/service-fees/transactionshistory.phtml, line: 36
-# File: module/ages/view/ages/sub-agents/add_giftcards.phtml, line: 12
-# File: module/ages/view/ages/sub-agents/add_recurringplanevents.phtml, line: 12
-# File: module/ages/view/ages/sub-agents/add_transactions.phtml, line: 13
-# File: module/ages/view/ages/sub-agents/edit_giftcards.phtml, line: 12
-# File: module/ages/view/ages/sub-agents/edit_recurringplanevents.phtml, line: 12
-# File: module/ages/view/ages/sub-agents/edit_transactions.phtml, line: 13
-msgid "Amount"
-msgstr ""
-#
 # File: module/ages/view/ages/agents/add_giftcards.phtml, line: 14
 # File: module/ages/view/ages/agents/edit_giftcards.phtml, line: 14
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5719
@@ -35794,7 +35941,7 @@ msgstr ""
 # File: module/setup/view/cruises/mundocruceros.phtml, line: 181
 # File: module/setup/view/cruises/politours.phtml, line: 134
 # File: module/setup/view/cruises/pullmantur.phtml, line: 155
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 321
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 326
 # File: module/setup/view/cruises/tourico.phtml, line: 228
 # File: module/setup/view/cruises/traveltek.phtml, line: 141
 # File: module/setup/view/hotels/abreu.phtml, line: 220
@@ -39920,10 +40067,6 @@ msgstr ""
 #
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5690
 msgid "Validating Carrier"
-msgstr ""
-#
-# File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5734
-msgid "Cruise line"
 msgstr ""
 #
 # File: module/ages/view/ages/dynamic-packaging/view.phtml, line: 5743
@@ -48740,8 +48883,8 @@ msgstr ""
 # File: module/setup/view/cruises/princess.phtml, line: 47
 # File: module/setup/view/cruises/pullmantur.phtml, line: 72
 # File: module/setup/view/cruises/pullmantur.phtml, line: 73
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 205
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 206
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 210
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 211
 # File: module/setup/view/cruises/sabre.phtml, line: 70
 # File: module/setup/view/cruises/sabre.phtml, line: 71
 # File: module/setup/view/cruises/tourico.phtml, line: 45
@@ -49126,8 +49269,8 @@ msgstr ""
 # File: module/setup/view/cruises/princess.phtml, line: 51
 # File: module/setup/view/cruises/pullmantur.phtml, line: 76
 # File: module/setup/view/cruises/pullmantur.phtml, line: 77
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 209
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 210
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 214
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 215
 # File: module/setup/view/cruises/sabre.phtml, line: 73
 # File: module/setup/view/cruises/sabre.phtml, line: 74
 # File: module/setup/view/cruises/tourico.phtml, line: 48
@@ -49513,8 +49656,8 @@ msgstr ""
 # File: module/setup/view/cruises/princess.phtml, line: 55
 # File: module/setup/view/cruises/pullmantur.phtml, line: 80
 # File: module/setup/view/cruises/pullmantur.phtml, line: 81
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 213
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 214
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 218
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 219
 # File: module/setup/view/cruises/sabre.phtml, line: 76
 # File: module/setup/view/cruises/sabre.phtml, line: 77
 # File: module/setup/view/cruises/tourico.phtml, line: 54
@@ -49901,8 +50044,8 @@ msgstr ""
 # File: module/setup/view/cruises/princess.phtml, line: 59
 # File: module/setup/view/cruises/pullmantur.phtml, line: 84
 # File: module/setup/view/cruises/pullmantur.phtml, line: 85
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 217
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 218
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 222
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 223
 # File: module/setup/view/cruises/sabre.phtml, line: 79
 # File: module/setup/view/cruises/sabre.phtml, line: 80
 # File: module/setup/view/cruises/tourico.phtml, line: 57
@@ -50539,7 +50682,7 @@ msgstr ""
 # File: module/setup/view/cruises/politours.phtml, line: 140
 # File: module/setup/view/cruises/princess.phtml, line: 108
 # File: module/setup/view/cruises/pullmantur.phtml, line: 170
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 369
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 374
 # File: module/setup/view/cruises/sabre.phtml, line: 162
 # File: module/setup/view/cruises/tourico.phtml, line: 243
 # File: module/setup/view/cruises/traveltek.phtml, line: 150
@@ -50856,7 +50999,7 @@ msgstr ""
 # File: module/setup/view/cruises/politours.phtml, line: 143
 # File: module/setup/view/cruises/princess.phtml, line: 111
 # File: module/setup/view/cruises/pullmantur.phtml, line: 173
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 372
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 377
 # File: module/setup/view/cruises/sabre.phtml, line: 174
 # File: module/setup/view/cruises/tourico.phtml, line: 246
 # File: module/setup/view/cruises/traveltek.phtml, line: 153
@@ -51060,7 +51203,7 @@ msgstr ""
 # File: module/setup/view/cruises/politours.phtml, line: 146
 # File: module/setup/view/cruises/princess.phtml, line: 114
 # File: module/setup/view/cruises/pullmantur.phtml, line: 176
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 375
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 380
 # File: module/setup/view/cruises/sabre.phtml, line: 177
 # File: module/setup/view/cruises/tourico.phtml, line: 258
 # File: module/setup/view/cruises/traveltek.phtml, line: 156
@@ -51266,7 +51409,7 @@ msgstr ""
 # File: module/setup/view/cruises/politours.phtml, line: 149
 # File: module/setup/view/cruises/princess.phtml, line: 117
 # File: module/setup/view/cruises/pullmantur.phtml, line: 179
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 378
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 383
 # File: module/setup/view/cruises/sabre.phtml, line: 180
 # File: module/setup/view/cruises/tourico.phtml, line: 261
 # File: module/setup/view/cruises/traveltek.phtml, line: 159
@@ -51776,7 +51919,7 @@ msgstr ""
 # File: module/setup/view/cruises/mundocruceros.phtml, line: 172
 # File: module/setup/view/cruises/politours.phtml, line: 131
 # File: module/setup/view/cruises/pullmantur.phtml, line: 152
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 318
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 323
 # File: module/setup/view/cruises/tourico.phtml, line: 225
 # File: module/setup/view/cruises/traveltek.phtml, line: 138
 # File: module/setup/view/hotels/amadeus.phtml, line: 291
@@ -54141,7 +54284,7 @@ msgstr ""
 #
 # File: module/setup/view/air/kiu.phtml, line: 219
 # File: module/setup/view/cruises/pullmantur.phtml, line: 164
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 342
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 347
 msgid "Please enter Terminal ID"
 msgstr ""
 #
@@ -56743,7 +56886,7 @@ msgstr ""
 # File: module/setup/view/cruises/mundocruceros.phtml, line: 184
 # File: module/setup/view/cruises/politours.phtml, line: 137
 # File: module/setup/view/cruises/pullmantur.phtml, line: 167
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 345
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 350
 # File: module/setup/view/cruises/traveltek.phtml, line: 144
 # File: module/setup/view/transfers/yourtransfer.phtml, line: 140
 msgid "Please enter service URL"
@@ -56994,6 +57137,7 @@ msgid "MSC Cruises Final Payment Days (90)"
 msgstr ""
 #
 # File: module/setup/view/cruises/msc.phtml, line: 119
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 137
 msgid "Enable Auto Pay"
 msgstr ""
 #
@@ -57118,12 +57262,12 @@ msgid "Company Short Name"
 msgstr ""
 #
 # File: module/setup/view/cruises/pullmantur.phtml, line: 158
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 336
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 341
 msgid "Please enter Requestor ID (Agency Id)"
 msgstr ""
 #
 # File: module/setup/view/cruises/pullmantur.phtml, line: 161
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 339
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 344
 msgid "Please enter Company Short Name"
 msgstr ""
 #
@@ -57205,116 +57349,116 @@ msgstr ""
 msgid "Enable Partner Pricing Feed Cache"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 141
-msgid "Enable VPS - Vacation Pricing & Search (VPS)"
-msgstr ""
-#
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 145
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 146
-msgid "VPS Country Code (ISO Code 3)"
+msgid "Enable VPS - Vacation Pricing & Search (VPS)"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 149
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 150
-msgid "VPS Base URL"
+msgid "VPS Country Code (ISO Code 3)"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 153
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 154
-msgid "VPS API Key"
+msgid "VPS Base URL"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 157
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 158
-msgid "VPS Probe Ship (RD)"
+msgid "VPS API Key"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 161
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 162
-msgid "VPS - Vacation Pricing & Search (VPS) - Test Key"
+msgid "VPS Probe Ship (RD)"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 165
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 166
-msgid "VPS - Vacation Pricing & Search (VPS) - Production Key"
+msgid "VPS - Vacation Pricing & Search (VPS) - Test Key"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 171
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 172
-msgid "VPS Client Id"
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 169
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 170
+msgid "VPS - Vacation Pricing & Search (VPS) - Production Key"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 175
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 176
-msgid "VPS Agency Id"
+msgid "VPS Client Id"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 179
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 180
-msgid "VPS Company Short"
+msgid "VPS Agency Id"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 183
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 184
-msgid "VPS Currency"
+msgid "VPS Company Short"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 189
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 190
-msgid "Stage UserID"
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 187
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 188
+msgid "VPS Currency"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 193
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 194
-msgid "Stage User Password"
+msgid "Stage UserID"
 msgstr ""
 #
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 197
 # File: module/setup/view/cruises/royalcaribbean.phtml, line: 198
+msgid "Stage User Password"
+msgstr ""
+#
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 201
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 202
 msgid "Stage Service URL"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 324
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 329
 msgid "Please enter VPS Client Id"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 327
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 332
 msgid "Please enter VPS Agency Id"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 330
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 335
 msgid "Please enter VPS Company Shortpassword"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 333
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 338
 msgid "Please enter VPS Currency"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 348
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 353
 msgid "Please enter Document Language Iso Code"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 351
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 356
 msgid "Please enter Default Address Line"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 354
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 359
 msgid "Please enter Default City Name"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 357
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 362
 msgid "Please enter Default Postal Code"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 360
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 365
 msgid "Please enter Default Country Code (ISO 2)"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 363
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 368
 msgid "Please enter Default Email Address"
 msgstr ""
 #
-# File: module/setup/view/cruises/royalcaribbean.phtml, line: 366
+# File: module/setup/view/cruises/royalcaribbean.phtml, line: 371
 msgid "Please enter Default Phone"
 msgstr ""
 #
